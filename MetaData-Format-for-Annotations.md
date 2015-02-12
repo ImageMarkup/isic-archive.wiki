@@ -11,7 +11,7 @@ In Phase 2, we are using a superpixel/tile-based approach to image markup.  The 
 
 ## Sample JSON
 
-{
+    {
     "p2": {
         "image": {
             "size": 2798371,
