@@ -680,7 +680,7 @@ The next top-level tag that is relevant is **user_annotation**, which can seem o
             ],
             "login": "marghooa",
             "_id": "54cbe807bae47819d8e4c79a",
-            "email": "marghooa@mskcc.org",
+            "email": "REMOVED",
             "size": 0
         },
         "markup_model": {
