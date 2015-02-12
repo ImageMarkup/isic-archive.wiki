@@ -8,6 +8,8 @@ An annotation for a given image/object is currently stored as a nested JSON obje
 ### How Annotations and Markups are Stored:
 In Phase 2, we are using a superpixel/tile-based approach to image markup.  The actual coordinates/region that is marked up is stored as a separate PNG file that is a label map; so selecting all the voxels corresponding to index = 2 would extract a small region of the screen.  Please note that we are using two channels  ( R and alpha channel I believe) for the label map so we can support > 256 indexes.  
 
+## For example, the top level tag/annotation has the first elelement as **p2** for phase2; phase2 then has a number of properties, the first of which is **image**; image then has relevant metadata including file size, folderID (which is where things are stored in the GIRDER framework), baseParentID, and other top level tags. _Importantly_ within this **image** object, is a second dictionary called **meta**, which as you may guess includes additional metadata. 
+
 
 ## Sample JSON
 
