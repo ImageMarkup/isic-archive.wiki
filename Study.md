@@ -9,8 +9,8 @@ Each **study** has the following properties:
 * `description`: The paragraph-length description of this study.
 * `images`: The list of [[image|Image]] items, each of which will be annotated for this study.
 * `users`: The list of [[user|User]] items, each of whom will create annotations for this study.
-* `questions`: The list **question** items that are posed to annotators during this study.
-* `features`: The list of **feature** items that are available for annotators to markup.
+* `questions`: The list **question**s that are posed to annotators during this study.
+* `features`: The list of **feature**s that are available for annotators to markup.
 * `creator`: The [[user|User]] who created this study.
 * `created`: The UTC time that the study was created.
 
