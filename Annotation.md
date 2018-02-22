@@ -63,4 +63,4 @@ Note that the **annotation** object only includes a summary of **markup** states
 # API
 This is a WIP...
 * [`GET /annotation/{annotationId}`](https://isic-archive.com/api/v1#!/annotation/annotation_getAnnotation) to get an **annotation** object
-* `GET /annotation/{annotationId}/markup/{featureName}`] to get a **markup**'s full mask
+* `GET /annotation/{annotationId}/markup/{feature}`] to get a **markup**'s full mask
