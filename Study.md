@@ -25,6 +25,7 @@ A typical **study** object is JSON-encoded, and may look like:
 ```
 {
     "_id": "",
+    ...
 }
 ```
 ...
