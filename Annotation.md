@@ -29,7 +29,7 @@ Often, it is useful enough to know merely whether a [[feature|Study#feature]] wa
 * an absent **markup** indicating that a user did not evaluate the image for the presence of that [[feature|Study#feature]].
 
 # Example object
-An **annotation** object may look like:
+A typically **annotation** object is JSON-encoded, and may look like:
 ```
 {
     "_id": "5a8e42c0120cd619c5c1eb81",
@@ -57,3 +57,5 @@ An **annotation** object may look like:
     ]
 }
 ```
+
+Note that the **annotation** object only includes a summary of **markup** states. A full **markup** overlay mask is an 8-bit image, with pixel values of `0` (0%), `128` (50%), or `255` (100%). It is typically encoded as a greyscale PNG.
