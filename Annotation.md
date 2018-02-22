@@ -1,4 +1,4 @@
-# Concepts
+# Concept
 An **annotation** stores a [[user|User]]'s clinical interpretation of a single [[image|Image]], within the context of a given [[study|Study]].
 
 Each **annotation** has the following properties:
