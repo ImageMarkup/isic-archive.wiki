@@ -9,7 +9,7 @@ Each **annotation** has the following properties:
 * `startTime`: The UTC time that the `user` started the annotation process.
 * `stopTime`: The UTC time that the `user` finished the annotation process.
 * `responses`: A list of [[response|Annotation#response]] items, created during this annotation.
-* `markups`: A list of [[markup|Annotation#markup]] items, created during this annotation.
+* `markups`: A list of [[markup|Annotation#markup]] boolean summary items, created during this annotation.
 
 ## Response
 A **response** is a [[user|User]]'s subjective answer to a single [[question|Study#question]], within the context of a given **annotation**. Since [[question|Study#question]]s concern attributes of the entire image, a **response** is non-localized (global; lesion-level), and is typically textual.
