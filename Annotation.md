@@ -29,7 +29,7 @@ Often, it is useful enough to know merely whether a [[feature|Study#feature]] wa
 * an absent **markup** indicating that a user did not evaluate the image for the presence of that [[feature|Study#feature]].
 
 # Example
-A typically **annotation** object is JSON-encoded, and may look like:
+A typical **annotation** object is JSON-encoded, and may look like:
 ```
 {
     "_id": "5a8e42c0120cd619c5c1eb81",
