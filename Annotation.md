@@ -14,14 +14,14 @@ Each **annotation** has the following properties:
 ## Response
 A **response** is a [[user|User]]'s subjective answer to a single [[question|Study#question]], within the context of a given **annotation**. Since [[question|Study#question]]s concern attributes of the entire image, a **response** is non-localized (global; lesion-level), and is typically textual.
 
-Depending on the properties of the corresponding [[question|Study#question]], a **response**'s may be entered as free-text or as an enumerated text value. At present, a **response** will always be encoded as a text string, but this may be generalized in the future.
+Depending on the properties of the corresponding [[question|Study#question]], a **response** may be entered as free-text or as an enumerated text value. At present, a **response** will always be encoded as a text string, but this may be generalized in the future.
 
 ## Markup
 A **markup** is a [[user|User]]'s subjective evaluation of a single [[feature|Study#feature]]'s presence or absence, within the context of a given **annotation**. Since [[feature|Study#feature]]s occur within particular areas of an image, a **markup** is localized (local; regional).
 
 A **markup** is expressed in the most detail as an overlay mask, with the same dimensions as the **annotation**'s [[image|Image]]. The values (pixels) of the mask express the user's confidence that the [[feature|Study#feature]] is expressed at each location throughout the image; typical confidence values are 0% (absent), 50% (possible), and 100% (present).
 
-Note, it is possible for a **markup** to contain an entirely 'empty' mask (all 0% values); this indicates that a user has evaluated the image for the presence of the [[feature|Study#feature]], and affirmatively decided that it was absent everywhere. This is distinct from the mere omission of a **markup** for a given [[feature|Study#feature]], which indicates that a user did evaluate the image for the presence of that [[feature|Study#feature]] during the **annotation**.
+Note, it is possible for a **markup** to contain an entirely 'empty' mask (all 0% values); this indicates that a user has evaluated the image for the presence of the [[feature|Study#feature]], and affirmatively decided that it was absent everywhere. This is distinct from the mere omission of a **markup** for a given [[feature|Study#feature]], which indicates that a user did not evaluate the image for the presence of that [[feature|Study#feature]] during the **annotation**.
 
 Often, it is useful enough to know merely whether a [[feature|Study#feature]] was found anywhere within a given **annotation**'s image. In these cases, a **markup** can be summarized by a simple boolean (`true` / `false`) value:
 * `true` indicating that the **markup** contained some non-absent regions (i.e. some 50% or 100% values)
