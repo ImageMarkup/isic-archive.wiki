@@ -61,4 +61,7 @@ A typically **annotation** object is JSON-encoded, and may look like:
 Note that the **annotation** object only includes a summary of **markup** states. A full **markup** overlay mask is an 8-bit image, with pixel values of `0` (0%), `128` (50%), or `255` (100%). It is typically encoded as a greyscale PNG.
 
 # API
-...
+This is a WIP...
+* [`GET /annotation/{annotationId}`](https://isic-archive.com/api/v1#!/annotation/annotation_getAnnotation)
+* [`GET /annotation/{annotationId}/{featureId}/mask`](https://isic-archive.com/api/v1#!/annotation/annotation_getAnnotationFeatureMask)
+  * This may move to `GET /annotation/{annotationId}/{featureId}`
