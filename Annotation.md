@@ -8,8 +8,8 @@ Each **annotation** has the following properties:
 * `study`: The [[study|Study]] under which this annotation took place; this defines which **feature**s were available for the user to annotate.
 * `startTime`: The UTC time that the `user` started the annotation process.
 * `stopTime`: The UTC time that the `user` finished the annotation process.
-* `responses`: A list of [[response|Annotation#response]] items, created during this annotation.
-* `markups`: A list of [[markup|Annotation#markup]] boolean summary items, created during this annotation.
+* `responses`: A mapping of [[response|Annotation#response]] items, created during this annotation.
+* `markups`: A mapping of [[markup|Annotation#markup]] boolean summary items, created during this annotation.
 
 ## Response
 A **response** is a [[user|User]]'s subjective answer to a single [[question|Study#question]], within the context of a given **annotation**. Since [[question|Study#question]]s concern attributes of the entire image, a **response** is non-localized (global; lesion-level), and is typically textual.
@@ -47,14 +47,14 @@ A typical **annotation** object is JSON-encoded, and may look like:
     },
     "startTime": "2018-01-24T22:43:12+00:00", 
     "stopTime": "2018-01-24T22:49:37+00:00",
-    "responses": [
+    "responses": {
         "Classify this lesion as benign or malignant": "Benign",
         "Enter any other clinical observations": "atypical nevus"
-    ],
-    "markups": [
+    },
+    "markups": {
         "Dots : Regular": true,
         "Structureless : Homogeneous pattern : NOS": false
-    ]
+    }
 }
 ```
 
