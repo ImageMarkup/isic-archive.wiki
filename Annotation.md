@@ -35,15 +35,15 @@ A typical **annotation** object is JSON-encoded, and may look like:
     "_id": "5a8e42c0120cd619c5c1eb81",
     "image": {
         "_id": "5a8e42bf5db34f881b9a9435",
-        "name" "ISIC_0004321"
+        "name": "ISIC_0004321"
     },
     "user": {
         "_id": "5a8e42bedf9113f4204fe515",
-        "name" "User A1B2"
+        "name": "User A1B2"
     },
     "study": {
         "_id": "5a8e42c0b12c4db6763689ec",
-        "name" "Trainee Diagnosis Study"
+        "name": "Trainee Diagnosis Study"
     },
     "startTime": "2018-01-24T22:43:12+00:00", 
     "stopTime": "2018-01-24T22:49:37+00:00",
