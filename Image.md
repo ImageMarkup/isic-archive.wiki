@@ -49,5 +49,6 @@ The following metadata fields are currently recognized, and will be parsed and v
     * atypical melanocytic proliferation
     * lentigo simplex
     * lentigo NOS
-    if the 
+    with any other 
+
   * If the *image* `meta.clinical.melanocytic` is one of:
