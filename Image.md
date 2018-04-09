@@ -30,8 +30,10 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
 * `age`
   * Allowed values:
     * any integer
+    * `85` (aliases: `85+`)
     * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.age_approx`
+  * Note: this value will be automatically clipped at `85`, where any value greater than this will be stored as `85`.
   * Note: this value will automatically rounded to 5-year intervals, to ensure data de-identification. However, the original value will continue to be stored internally as private metadata.
 
 * `sex` (aliases: `gender`)
@@ -110,7 +112,7 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
     * `false` (aliases: `no`)
     * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.melanocytic`
-  * Note, the value of `melanocytic` interacts with `meta.clinical.diagnosis`:
+  * Note: the value of `melanocytic` interacts with `meta.clinical.diagnosis`:
     * An **image** has a *melancytic diagnosis* if `meta.clinical.diagnosis` is known and is one of:
       * `AIMP`
       * `melanoma`
@@ -136,7 +138,7 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
     * `indeterminate/malignant`
     * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.benign_malignant`
-  * Note, the value of `benign_malignant` interacts with `meta.clinical.diagnosis`:
+  * Note: the value of `benign_malignant` interacts with `meta.clinical.diagnosis`:
     * If `meta.clinical.diagnosis` is `melanoma`, then `benign_malignant` must be `malignant` (and if absent, will be automatically set as such).
     * If `meta.clinical.diagnosis` is `nevus`, then `benign_malignant` must be `benign`, `indeterminate/benign`, or `indeterminate` (and if absent and `diagnosis_confirm_type` is not `histopathology` or absent, will automatically be set as such).
     * If `meta.clinical.diagnosis` is `basal cell carcinoma` or `squamous cell carcinoma`, and if `benign_malignant` is `benign` or `indeterminate/benign`, then a warning will be issued.
@@ -149,7 +151,7 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
     * `confocal microscopy with consensus dermoscopy`
     * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.diagnosis_confirm_type`
-  * Note, the value of `diagnosis_confirm_type` interacts with `meta.clinical.benign_malignant`:
+  * Note: the value of `diagnosis_confirm_type` interacts with `meta.clinical.benign_malignant`:
     * If `meta.clinical.benign_malignant` is `indeterminate/benign`, `indeterminate/malignant`, `indeterminate`, or `malignant` (i.e. anything other than `benign` or absent), then `diagnosis_confirm_type` must be `histopathology` (and if absent, will be automatically set as such).
 
 ### Clinical Metadata: Nevus
