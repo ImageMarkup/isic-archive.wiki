@@ -3,13 +3,14 @@ Metadata may be added to an **image** by users with `EDIT` access to containing 
 
 The following metadata fields are currently recognized, and will be parsed and validated:
 
-*Note: Any metadata values of `unknown` or `''` (empty string) are always allowed. These will be validated as though the field was absent.*
+## Acquisition Metadata
 
 * `image_type`
   * Allowed values:
     * `dermoscopic`
     * `clinical`
     * `overview`
+    * `unknown` (aliases: `''`)
   * Stored as: `meta.acquisition.image_type`
 
 * `dermoscopic_type` (aliases: `dermoscopy_type`)
@@ -17,12 +18,16 @@ The following metadata fields are currently recognized, and will be parsed and v
     * `contact polarized`
     * `contact non-polarized`
     * `non-contact polarized`
-    * 'not applicable'
+    * `unknown` (aliases: `''`, `not applicable`)
   * Stored as: `meta.acquisition.dermoscopic_type`
+  * This field should only be set if `meta.acquisition.image_type` is `dermoscopic`. Otherwise, this value must be absent (or `unknown`).
+
+## Clinical Metadata
 
 * `age`
   * Allowed values:
     * any integer
+    * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.age_approx`
   * Note: this value will automatically rounded to 5-year intervals, to ensure data de-identification. However, the original value will continue to be stored internally as private metadata.
 
@@ -30,30 +35,36 @@ The following metadata fields are currently recognized, and will be parsed and v
   * Allowed values:
     * `male` (aliases: `m`)
     * `female` (aliases: `f`)
+    * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.sex`
 
 * `family_hx_mm` (aliases: `FamHxMM`)
   * Allowed values:
     * `true` (aliases: `yes`)
     * `false` (aliases: `no`)
+    * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.family_hx_mm`
 
 * `personal_hx_mm`
   * Allowed values:
     * `true` (aliases: `yes`)
     * `false` (aliases: `no`)
+    * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.personal_hx_mm`
 
 * `clin_size_long_diam_mm`
   * Allowed values:
     * floating-point value with units of `um`, `mm`, or `cm`
       * e.g. `4.5 mm`, or `1cm`
+    * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.clin_size_long_diam_mm`
+  * Note: this value will automatically be converted to units of `mm`, once stored.
 
 * `melanocytic`
   * Allowed values:
     * `true` (aliases: `yes`)
     * `false` (aliases: `no`)
+    * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.melanocytic`
   * Note, the value of `melanocytic` interacts with `meta.clinical.diagnosis`:
     * An **image** has a *melancytic diagnosis* if `meta.clinical.diagnosis` is known and is one of:
@@ -78,6 +89,7 @@ The following metadata fields are currently recognized, and will be parsed and v
     * `serial imaging showing no change`
     * `single image expert consensus`
     * `confocal microscopy with consensus dermoscopy`
+    * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.diagnosis_confirm_type`
   * TODO: validation logic
 
@@ -88,6 +100,7 @@ The following metadata fields are currently recognized, and will be parsed and v
     * `indeterminate` (aliases: `indeterminable`)
     * `indeterminate/benign`
     * `indeterminate/malignant`
+    * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.benign_malignant`
   * TODO: validation logic
 
@@ -129,8 +142,13 @@ The following metadata fields are currently recognized, and will be parsed and v
     * `pigmented benign keratosis`
     * `vascular lesion`
     * `other`
+    * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.diagnosis`
   * TODO: validation logic
+
+### Clinical Metadata: Nevus
+
+The following metadata fields only apply when `meta.clinical.diagnosis` is `nevus` or `nevus spilus`:
 
 * `nevus_type`
   * Allowed values:
@@ -144,5 +162,60 @@ The following metadata fields are currently recognized, and will be parsed and v
     * `plexiform spindle cell`
     * `special site`
     * `spitz`
+    * `unknown` (aliases: `''`, `not applicable`)
   * Stored as: `meta.clinical.nevus_type`
   * TODO: validation logic
+
+### Clinical Metadata: Melanoma
+
+The following metadata fields only apply when `meta.clinical.diagnosis` is `melanoma`:
+
+* `mel_thick_mm` (aliases: `mel_thick`)
+  * Allowed values:
+    * floating-point value with units of `mm`
+      * e.g. `4.5 mm`, `1mm`, or `3.25`
+    * `unknown` (aliases: `''`, 'not applicable')
+  * Stored as: `meta.clinical.mel_thick_mm`
+  * TODO: validation logic
+
+* `mel_class`
+  * Allowed values:
+    * `melanoma in situ`
+    * `invasive melanoma`
+    * `recurrent/persistent melanoma, in situ` (aliases: `recurrent/persistent melanoma in situ`)
+    * `recurrent/persistent melanoma, invasive` (aliases: `recurrent/persistent melanoma invasive`)
+    * `melanoma NOS` (aliases: `melanoma nos`)
+    * `unknown` (aliases: `''`, `not applicable`)
+  * Stored as: `meta.clinical.mel_class`
+  * TODO: validation logic
+
+* `mel_type`
+  * Allowed values:
+    * `superficial spreading melanoma` (aliases: `ssm`)
+    * `nodular melanoma`
+    * `lentigo maligna melanoma` (aliases: `lmm`)
+    * `acral lentiginous melanoma` (aliases: `alm`)
+    * `melanoma NOS` (aliases: `melanoma nos`)
+    * `unknown` (aliases: `''`, `not applicable`)
+  * Stored as: `meta.clinical.mel_type`
+  * TODO: validation logic
+
+* `mel_mitotic_index` (aliases: `mel_mit`)
+  * Allowed values:
+    * `0/mm^2` (aliases: `0/mm2`)
+    * `<1/mm^2` (aliases: `<1/mm2`)
+    * `1/mm^2` (aliases: `1/mm2`)
+    * `2/mm^2` (aliases: `2/mm2`)
+    * `3/mm^2` (aliases: `3/mm2`)
+    * `4/mm^2` (aliases: `4/mm2`)
+    * `>4/mm^2` (aliases: `>4/mm2`)
+    * `unknown` (aliases: `''`, `not applicable`)
+  * Stored as: `meta.clinical.mel_mitotic_index`
+  * TODO: validation logic
+
+* `mel_ulcer` (aliases: `ulcer`)
+  * Allowed values:
+    * `true` (aliases: `yes`)
+    * `false` (aliases: `no`)
+    * `unknown` (aliases: `''`, `not applicable`)
+  * Stored as: `meta.clinical.mel_ulcer`
