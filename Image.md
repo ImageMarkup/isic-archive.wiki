@@ -1,7 +1,7 @@
 # Metadata
-Metadata may be added to an **image** by users with `EDIT` access to containing **dataset**.
+Metadata may be added to an **image** by users with `EDIT` access to the containing **dataset**.
 
-The following metadata fields are currently recognized, and will be parsed and validated:
+The following metadata fields are currently recognized, and will be parsed and validated. Any additional metadata fields (not matching one of these names) will be stored without validation as publicly-accessible "unstructured" metadata under `meta.unstructured`.
 
 ## Acquisition Metadata
 
