@@ -13,6 +13,10 @@ The following metadata fields are currently recognized, and will be parsed and v
     * `unknown` (aliases: `''`)
   * Stored as: `meta.acquisition.image_type`
 
+### Clinical Metadata: Dermoscopy
+
+The following metadata fields only apply when `meta.acquisition.image_type` is `dermoscopic`:
+
 * `dermoscopic_type` (aliases: `dermoscopy_type`)
   * Allowed values:
     * `contact polarized`
@@ -20,7 +24,6 @@ The following metadata fields are currently recognized, and will be parsed and v
     * `non-contact polarized`
     * `unknown` (aliases: `''`, `not applicable`)
   * Stored as: `meta.acquisition.dermoscopic_type`
-  * This field should only be set if `meta.acquisition.image_type` is `dermoscopic`. Otherwise, this value must be absent (or `unknown`).
 
 ## Clinical Metadata
 
@@ -102,7 +105,10 @@ The following metadata fields are currently recognized, and will be parsed and v
     * `indeterminate/malignant`
     * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.benign_malignant`
-  * TODO: validation logic
+  * Note, the value of `benign_malignant` interacts with `meta.clinical.diagnosis`:
+    * If `meta.clinical.diagnosis` is `melanoma`, then `benign_malignant` must be `malignant` (and if absent, will be automatically set as such).
+    * If `meta.clinical.diagnosis` is `nevus`, then `benign_malignant` must be `benign`, `indeterminate/benign`, or `indeterminate`.
+    * If `meta.clinical.diagnosis` is `basal cell carcinoma` or `squamous cell carcinoma`, and if `benign_malignant` is `benign` or `indeterminate/benign`, then a warning will be issued.
 
 * `diagnosis` (aliases: `path_diagnosis`)
   * Allowed values:
@@ -144,7 +150,6 @@ The following metadata fields are currently recognized, and will be parsed and v
     * `other`
     * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.diagnosis`
-  * TODO: validation logic
 
 ### Clinical Metadata: Nevus
 
@@ -164,7 +169,6 @@ The following metadata fields only apply when `meta.clinical.diagnosis` is `nevu
     * `spitz`
     * `unknown` (aliases: `''`, `not applicable`)
   * Stored as: `meta.clinical.nevus_type`
-  * TODO: validation logic
 
 ### Clinical Metadata: Melanoma
 
@@ -176,7 +180,6 @@ The following metadata fields only apply when `meta.clinical.diagnosis` is `mela
       * e.g. `4.5 mm`, `1mm`, or `3.25`
     * `unknown` (aliases: `''`, 'not applicable')
   * Stored as: `meta.clinical.mel_thick_mm`
-  * TODO: validation logic
 
 * `mel_class`
   * Allowed values:
@@ -187,7 +190,6 @@ The following metadata fields only apply when `meta.clinical.diagnosis` is `mela
     * `melanoma NOS` (aliases: `melanoma nos`)
     * `unknown` (aliases: `''`, `not applicable`)
   * Stored as: `meta.clinical.mel_class`
-  * TODO: validation logic
 
 * `mel_type`
   * Allowed values:
@@ -198,7 +200,6 @@ The following metadata fields only apply when `meta.clinical.diagnosis` is `mela
     * `melanoma NOS` (aliases: `melanoma nos`)
     * `unknown` (aliases: `''`, `not applicable`)
   * Stored as: `meta.clinical.mel_type`
-  * TODO: validation logic
 
 * `mel_mitotic_index` (aliases: `mel_mit`)
   * Allowed values:
@@ -211,7 +212,6 @@ The following metadata fields only apply when `meta.clinical.diagnosis` is `mela
     * `>4/mm^2` (aliases: `>4/mm2`)
     * `unknown` (aliases: `''`, `not applicable`)
   * Stored as: `meta.clinical.mel_mitotic_index`
-  * TODO: validation logic
 
 * `mel_ulcer` (aliases: `ulcer`)
   * Allowed values:
