@@ -3,7 +3,7 @@ Metadata may be added to an **image** by users with `EDIT` access to containing 
 
 The following metadata fields are currently recognized, and will be parsed and validated:
 
-* Note: Any metadata values of `unknown` or `''` (empty string) are always allowed. These will be validated as though the field was absent.*
+*Note: Any metadata values of `unknown` or `''` (empty string) are always allowed. These will be validated as though the field was absent.*
 
 * `image_type`
   * Allowed values:
