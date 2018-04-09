@@ -40,7 +40,7 @@ The following metadata fields are currently recognized, and will be parsed and v
     * `false` (aliases: `no`)
     * `unknown`
   * Stored as: `meta.clinical.melanocytic`
-  * Note: `melanocytic diagnoses` are considered to be:
+  * If the *image* `meta.clinical.melanocytic` is known and is a **melancytic diagnosis**:
     * AIMP
     * melanoma
     * melanoma metastasis
@@ -49,6 +49,5 @@ The following metadata fields are currently recognized, and will be parsed and v
     * atypical melanocytic proliferation
     * lentigo simplex
     * lentigo NOS
-    with any other 
 
-  * If the *image* `meta.clinical.melanocytic` is one of:
+    then this value 
