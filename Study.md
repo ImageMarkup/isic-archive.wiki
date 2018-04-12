@@ -217,7 +217,7 @@ At present, only **features** from the *Master Feature List* may be included in 
 
 Some types of visual patterns appear multiple times on the *Master Feature List* as distinct **features**, as the same semantic pattern may be commonly referred to using multiple terminologies or locations within a hierarchy.
 
-However, to preserve information about which particular **feature** an **annotator** may prefer, the API does not recognize or combine synonymous **feature** terms. Instead, it is the responsibility of the client (either a web application or an API script) to include all synonymous **features** when creating a **study** and when performing queries of **markups**.
+However, to preserve information about which particular **feature** an **annotator** is actually using, the API does not recognize or combine synonymous **feature** terms. Instead, it is the responsibility of the client (either a web application or an API script) to include all synonymous **features** when creating a **study** and when performing queries of **markups**.
 
 For reference, the synonymous terms of the *Master Feature List* are:
 
