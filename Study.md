@@ -20,7 +20,7 @@ An **annotator** is a **[[user|User]]** who is participating in a **study**. All
 ## Question
 A **question** is textual prompt, asking for clinical interpretations regarding a whole **image**.
 
-For each **question** in a **study**, **annotators** will prompted provide a free-text value or a multiple-choice text value (depending on the properties of the **question**) for each **image** of the **study**, creating **[[responses|Study#response]]** in an **[[annotation|Annotation]]** as a result.
+For each **question** in a **study**, **annotators** will prompted input a free-text value or a multiple-choice text value (depending on the properties of the **question**) on each **image** of the **study**, creating **[[responses|Study#response]]** in an **[[annotation|Annotation]]** as a result.
 
 
 ## Feature
