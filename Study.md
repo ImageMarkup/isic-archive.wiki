@@ -224,326 +224,430 @@ For reference, the synonymous terms of the *Master Feature List* are:
   <summary>Click to expand</summary>
   <table>
     <tr>
-      <ul>
-        <li><code>Lines : Angulated lines / Polygons / Zig-zag pattern</code></li>
-        <li><code>Miscellaneous : Angulated lines / Polygons</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Angulated lines / Polygons / Zig-zag pattern</code></li>
+          <li><code>Miscellaneous : Angulated lines / Polygons</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Atypical pigment network / Reticulation</code></li>
-        <li><code>Network : Atypical pigment network / Reticulation</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Atypical pigment network / Reticulation</code></li>
+          <li><code>Network : Atypical pigment network / Reticulation</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Broadened pigment network / Reticulation</code></li>
-        <li><code>Network : Broadened pigment network / Reticulation</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Broadened pigment network / Reticulation</code></li>
+          <li><code>Network : Broadened pigment network / Reticulation</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Crypts</code></li>
-        <li><code>Miscellaneous : Crypts</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Crypts</code></li>
+          <li><code>Miscellaneous : Crypts</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Delicate pigment network / Reticulation</code></li>
-        <li><code>Network : Delicate Pigment Network / Reticulation</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Delicate pigment network / Reticulation</code></li>
+          <li><code>Network : Delicate Pigment Network / Reticulation</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Negative pigment network</code></li>
-        <li><code>Network : Negative pigment network</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Negative pigment network</code></li>
+          <li><code>Network : Negative pigment network</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Pseudopods</code></li>
-        <li><code>Miscellaneous : Pseudopods</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Pseudopods</code></li>
+          <li><code>Miscellaneous : Pseudopods</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Radial streaming</code></li>
-        <li><code>Miscellaneous : Radial streaming</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Radial streaming</code></li>
+          <li><code>Miscellaneous : Radial streaming</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Spoke wheel areas</code></li>
-        <li><code>Globules / Clods : Spoke wheel areas</code></li>
-        <li><code>Miscellaneous : Spoke wheel area</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Spoke wheel areas</code></li>
+          <li><code>Globules / Clods : Spoke wheel areas</code></li>
+          <li><code>Miscellaneous : Spoke wheel area</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Streaks</code></li>
-        <li><code>Miscellaneous : Streaks</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Streaks</code></li>
+          <li><code>Miscellaneous : Streaks</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Starburst pattern</code></li>
-        <li><code>Pattern : Starburst</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Starburst pattern</code></li>
+          <li><code>Pattern : Starburst</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Typical pigment network / Reticulation</code></li>
-        <li><code>Network : Typical pigment network / Reticulation</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Typical pigment network / Reticulation</code></li>
+          <li><code>Network : Typical pigment network / Reticulation</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Globules / Clods : Comedo-like openings</code></li>
-        <li><code>Miscellaneous : Comedo-like openings</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Globules / Clods : Comedo-like openings</code></li>
+          <li><code>Miscellaneous : Comedo-like openings</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Leaf like areas</code></li>
-        <li><code>Globules / Clods : Leaflike area</code></li>
-        <li><code>Miscellaneous : Leaflike area</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Leaf like areas</code></li>
+          <li><code>Globules / Clods : Leaflike area</code></li>
+          <li><code>Miscellaneous : Leaflike area</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Globules / Clods : Milia-like cysts</code></li>
-        <li><code>Dots : Milia-like cysts</code></li>
-        <li><code>Miscellaneous : Milia-like cysts, cloudy or starry</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Globules / Clods : Milia-like cysts</code></li>
+          <li><code>Dots : Milia-like cysts</code></li>
+          <li><code>Miscellaneous : Milia-like cysts, cloudy or starry</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Globules / Clods : Shiny white blotches and strands</code></li>
-        <li><code>Shiny white structures : Shiny white blotches and strands</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Globules / Clods : Shiny white blotches and strands</code></li>
+          <li><code>Shiny white structures : Shiny white blotches and strands</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Dots : Annular-granular pattern</code></li>
-        <li><code>Facial Skin : Annular-granular pattern</code></li>
-        <li><code>Miscellaneous : Annular-granular pattern</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Dots : Annular-granular pattern</code></li>
+          <li><code>Facial Skin : Annular-granular pattern</code></li>
+          <li><code>Miscellaneous : Annular-granular pattern</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Dots : Rosettes</code></li>
-        <li><code>Shiny white structures : Rosettes</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Dots : Rosettes</code></li>
+          <li><code>Shiny white structures : Rosettes</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Circles & Semicircles : Asymmetric follicular openings</code></li>
-        <li><code>Facial Skin : Asymmetric follicular openings</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Circles & Semicircles : Asymmetric follicular openings</code></li>
+          <li><code>Facial Skin : Asymmetric follicular openings</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Circles & Semicircles : Circle within a circle</code></li>
-        <li><code>Facial Skin : Circle within a circle</code></li>
-        <li><code>Miscellaneous : Circle within a circle</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Circles & Semicircles : Circle within a circle</code></li>
+          <li><code>Facial Skin : Circle within a circle</code></li>
+          <li><code>Miscellaneous : Circle within a circle</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Pseudonetwork</code></li>
-        <li><code>Facial Skin : Pseudonetwork</code></li>
-        <li><code>Miscellaneous : Pseudonetwork</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Pseudonetwork</code></li>
+          <li><code>Facial Skin : Pseudonetwork</code></li>
+          <li><code>Miscellaneous : Pseudonetwork</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Nail lesions : Blood spots</code></li>
-        <li><code>Miscellaneous : Blood spots</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Nail lesions : Blood spots</code></li>
+          <li><code>Miscellaneous : Blood spots</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Nail lesions : Hutchinson sign</code></li>
-        <li><code>Miscellaneous : Hutchinson sign</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Nail lesions : Hutchinson sign</code></li>
+          <li><code>Miscellaneous : Hutchinson sign</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Nail lesions : Pseudo-Hutchinson sign</code></li>
-        <li><code>Miscellaneous : Pseudo-Hutchinson sign</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Nail lesions : Pseudo-Hutchinson sign</code></li>
+          <li><code>Miscellaneous : Pseudo-Hutchinson sign</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Vessels : String of pearls</code></li>
-        <li><code>Miscellaneous : String of pearls</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Vessels : String of pearls</code></li>
+          <li><code>Miscellaneous : String of pearls</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Blotch irregular</code></li>
-        <li><code>Miscellaneous : Blotch irregular</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Blotch irregular</code></li>
+          <li><code>Miscellaneous : Blotch irregular</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Blotch regular</code></li>
-        <li><code>Miscellaneous : Blotch regular</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Blotch regular</code></li>
+          <li><code>Miscellaneous : Blotch regular</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Blue-whitish veil</code></li>
-        <li><code>Miscellaneous : Blue-whitish veil</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Blue-whitish veil</code></li>
+          <li><code>Miscellaneous : Blue-whitish veil</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Parallel furrows pattern (volar lesions)</code></li>
-        <li><code>Pattern : Parallel furrow</code></li>
-        <li><code>Volar lesions : Parallel furrow pattern</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Parallel furrows pattern (volar lesions)</code></li>
+          <li><code>Pattern : Parallel furrow</code></li>
+          <li><code>Volar lesions : Parallel furrow pattern</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Parallel lines (volar lesions)</code></li>
-        <li><code>Pattern : Parallel ridge</code></li>
-        <li><code>Volar lesions : Parallel lines</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Parallel lines (volar lesions)</code></li>
+          <li><code>Pattern : Parallel ridge</code></li>
+          <li><code>Volar lesions : Parallel lines</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Parallel ridge pattern (volar lesions)</code></li>
-        <li><code>Volar lesions : Parallel ridge pattern</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Parallel ridge pattern (volar lesions)</code></li>
+          <li><code>Volar lesions : Parallel ridge pattern</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Globules / Clods : Lacunae : Red</code></li>
-        <li><code>Miscellaneous : Lacunae : Red</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Globules / Clods : Lacunae : Red</code></li>
+          <li><code>Miscellaneous : Lacunae : Red</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Globules / Clods : Lacunae : Black</code></li>
-        <li><code>Miscellaneous : Lacunae : Black</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Globules / Clods : Lacunae : Black</code></li>
+          <li><code>Miscellaneous : Lacunae : Black</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Globules / Clods : Lacunae : Blue</code></li>
-        <li><code>Miscellaneous : Lacunae : Blue</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Globules / Clods : Lacunae : Blue</code></li>
+          <li><code>Miscellaneous : Lacunae : Blue</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Globules / Clods : Lacunae : Red-purple</code></li>
-        <li><code>Miscellaneous : Lacunae : Red-purple</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Globules / Clods : Lacunae : Red-purple</code></li>
+          <li><code>Miscellaneous : Lacunae : Red-purple</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Globules / Clods : Lacunae : NOS</code></li>
-        <li><code>Miscellaneous : Lacunae : NOS</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Globules / Clods : Lacunae : NOS</code></li>
+          <li><code>Miscellaneous : Lacunae : NOS</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Fibrillar pattern</code></li>
-        <li><code>Pattern : Fibrilar</code></li>
-        <li><code>Volar lesions : Fibrilar pattern</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Fibrillar pattern</code></li>
+          <li><code>Pattern : Fibrilar</code></li>
+          <li><code>Volar lesions : Fibrilar pattern</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Pattern : Latticelike</code></li>
-        <li><code>Volar lesions : Latticelike pattern</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Pattern : Latticelike</code></li>
+          <li><code>Volar lesions : Latticelike pattern</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Rainbow pattern</code></li>
-        <li><code>Pattern : Rainbow</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Rainbow pattern</code></li>
+          <li><code>Pattern : Rainbow</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Cerebriform pattern</code></li>
-        <li><code>Pattern : Cerebriform</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Cerebriform pattern</code></li>
+          <li><code>Pattern : Cerebriform</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Strawberry pattern</code></li>
-        <li><code>Pattern : Strawberry</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Strawberry pattern</code></li>
+          <li><code>Pattern : Strawberry</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Scar-like depigmentation</code></li>
-        <li><code>Regression structures : Scarlike depigmentation</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Scar-like depigmentation</code></li>
+          <li><code>Regression structures : Scarlike depigmentation</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Dots : Peppering</code></li>
-        <li><code>Regression structures : Peppering / Granularity</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Dots : Peppering</code></li>
+          <li><code>Regression structures : Peppering / Granularity</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Shiny white streaks</code></li>
-        <li><code>Shiny white structures : Shiny white streaks</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Shiny white streaks</code></li>
+          <li><code>Shiny white structures : Shiny white streaks</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Homogeneous pattern : Blue</code></li>
-        <li><code>Pattern : Homogeneous : Blue</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Homogeneous pattern : Blue</code></li>
+          <li><code>Pattern : Homogeneous : Blue</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Homogeneous pattern : Brown</code></li>
-        <li><code>Pattern : Homogeneous : Brown</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Homogeneous pattern : Brown</code></li>
+          <li><code>Pattern : Homogeneous : Brown</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Homogeneous pattern : Pink</code></li>
-        <li><code>Pattern : Homogeneous : Pink</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Homogeneous pattern : Pink</code></li>
+          <li><code>Pattern : Homogeneous : Pink</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Homogeneous pattern : NOS</code></li>
-        <li><code>Pattern : Homogeneous : NOS</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Homogeneous pattern : NOS</code></li>
+          <li><code>Pattern : Homogeneous : NOS</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Circles & Semicircles : Brown</code></li>
-        <li><code>Facial Skin : Brown circles</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Circles & Semicircles : Brown</code></li>
+          <li><code>Facial Skin : Brown circles</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Structureless : Structureless brown (tan)</code></li>
-        <li><code>Miscellaneous : Structureless, brown (tan)</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Structureless : Structureless brown (tan)</code></li>
+          <li><code>Miscellaneous : Structureless, brown (tan)</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Fingerprint pattern</code></li>
-        <li><code>Pattern : Fingerprint</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Fingerprint pattern</code></li>
+          <li><code>Pattern : Fingerprint</code></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <ul>
-        <li><code>Lines : Rhomboids (facial skin)</code></li>
-        <li><code>Facial Skin : Rhomboids / Zig-zag pattern</code></li>
-        <li><code>Miscellaneous : Rhomboids / Zig-zag pattern</code></li>
-      </ul>
+      <td>
+        <ul>
+          <li><code>Lines : Rhomboids (facial skin)</code></li>
+          <li><code>Facial Skin : Rhomboids / Zig-zag pattern</code></li>
+          <li><code>Miscellaneous : Rhomboids / Zig-zag pattern</code></li>
+        </ul>
+      </td>
     </tr>
   </table>
 </details>
