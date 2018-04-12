@@ -12,7 +12,7 @@ Each **study** has the following properties:
 * `questions`: A list **questions** that are posed to **annotators**
 * `features`: A list of **features** that are available for **annotators** to markup
 * `creator`: A **[[user|User]]** who created this **study**
-* `created`: A [UTC time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time]) when this **study** was created
+* `created`: A [UTC time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time]) when this was created
 
 ## Annotator
 An **annotator** is a **[[user|User]]** who is participating in a **study**. All **annotators** are treated equally, so every **image**, **question**, and **feature** within the **study** is presented to every **annotator**.
