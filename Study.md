@@ -18,7 +18,16 @@ Each **study** has the following properties:
 ...
 
 ## Feature
-...
+A **feature** is a type of clinically-observable localized visual pattern within the skin.
+
+**Features** are not clinical properties of an entire lesion (e.g. lesion symmetry); they must occur at specific locations within the skin. **Features** are also not particular instances of a pattern within an image: this is [[**markup**|Annotation#markup]].
+
+At present, only **features** from the "Master Feature List" 
+
+
+### Master Feature List
+
+
 
 # Example
 A typical **study** object is JSON-encoded, and may look like:
