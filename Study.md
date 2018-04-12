@@ -15,17 +15,19 @@ Each **study** has the following properties:
 * `created`: A [UTC time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time]) when this **study** was created
 
 ## Annotator
-An **annotator** is a [[user|User]]
+An **annotator** is a **[[user|User]]** who is participating in a **study**. All **annotators** are treated equally, so every **image**, **question**, and **feature** within the **study** is presented to every **annotator**.
 
 ## Question
-...
+A **question** is textual prompt, asking for clinical interpretations regarding a whole **image**.
+
+Each **question** has a property allowing **annotators** to provide a free-text value or a multiple-choice text value as a **[response|Study#response]**.
 
 ## Feature
 A **feature** is a type of clinically-observable localized visual pattern within the skin.
 
 **Features** are not clinical properties of an entire lesion (e.g. lesion symmetry); rather, **features** must occur at specific locations within the skin. **Features** are also not particular observed instances of a pattern within an image: that is **[[markup|Annotation#markup]]**; rather, **features** are prototypical kinds of patterns.
 
-At present, only **features** from the *Master Feature List* may be included in a **study**. When so included, **annotators** will prompted provide their clinical interpretation of the location of all included **features** in each **image** of the **study**, creating **[[markup|Annotation#markup]]** as a result.
+At present, only **features** from the *Master Feature List* may be included in a **study**. When so included, **annotators** will prompted provide their clinical interpretation of the location of all included **features** in each **image** of the **study**, creating **[[markups|Annotation#markup]]** in an **[[annotation|Annotation]]** as a result.
 
 ### Master Feature List
 <details>
