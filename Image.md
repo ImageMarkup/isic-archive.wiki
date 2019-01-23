@@ -26,6 +26,17 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
   * Stored as: `meta.acquisition.dermoscopic_type`
 
 ## Clinical Metadata
+* `anatom_site_general`
+  * Allowed values:
+    * `head/neck`
+    * `upper extremity`
+    * `lower extremity`
+    * `anterior torso`
+    * `posterior torso`
+    * `palms/soles`
+    * `lateral torso`
+    * `unknown` (aliases: `''`)
+  * Stored as: `meta.clinical.anatom_site_general`
 
 * `age`
   * Allowed values:
