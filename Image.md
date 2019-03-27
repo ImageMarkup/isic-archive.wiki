@@ -33,9 +33,9 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
     * `lower extremity`
     * `anterior torso`
     * `posterior torso`
-    * `genitalia`
     * `palms/soles`
     * `lateral torso`
+    * `genitalia`
     * `unknown` (aliases: `''`)
   * Stored as: `meta.clinical.anatom_site_general`
 
