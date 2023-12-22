@@ -48,8 +48,8 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
 
 * `sex`
   * Allowed values:
-    * `male` (aliases: `m`)
-    * `female` (aliases: `f`)
+    * `male`
+    * `female`
   * Stored as: `meta.clinical.sex`
 
 * `family_hx_mm`
