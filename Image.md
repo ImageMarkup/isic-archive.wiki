@@ -25,6 +25,17 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
     * `non-contact polarized`
   * Stored as: `meta.acquisition.dermoscopic_type`
 
+### Clinical Metadata: TBP
+
+The following metadata fields only apply when `meta.acquisition.image_type` is `TBP tile: close-up` or `TBP tile: overview`:
+
+* `tbp_tile_type`
+  * Allowed values:
+    * `3D: white`
+    * `3D: XP`
+    * `2D`
+  * Stored as: `meta.acquisition.tbp_tile_type`
+
 ## Clinical Metadata
 * `anatom_site_general`
   * Allowed values:
