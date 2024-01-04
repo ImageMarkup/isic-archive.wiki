@@ -125,22 +125,6 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
     * `true` (aliases: `yes`)
     * `false` (aliases: `no`)
   * Stored as: `meta.clinical.melanocytic`
-  * Note: the value of `melanocytic` interacts with `meta.clinical.diagnosis`:
-    * An **image** has a *melancytic diagnosis* if `meta.clinical.diagnosis` is known and is one of:
-      * `AIMP`
-      * `melanoma`
-      * `melanoma metastasis`
-      * `nevus`
-      * `nevus spilus`
-      * `atypical melanocytic proliferation`
-      * `lentigo simplex`
-      * `lentigo NOS`
-
-    and an image has a *non-melancytic diagnosis* if `meta.clinical.diagnosis` is known and has another value.
-    * If an **image** has a *melancytic diagnosis*, then `melanocytic` will unconditionally be set to `true`. If a `false` value is provided, a warning will be issued.
-    * If an **image** has a *non-melancytic diagnosis*, then `melanocytic` will unconditionally be set to `false`. If a `true` value is provided, a warning will be issued.
-    * If an **image** has an unknown `meta.clinical.diagnosis`, then the provided value of `melanocytic` will be respected and used.
-    * Accordingly, a value of `melanocytic` should always be provided if known, as it will either provide useful data in the absence of `meta.clinical.diagnosis` or serve as a helpful guard against data errors otherwise.
 
 * `benign_malignant`
   * Allowed values:
@@ -151,9 +135,8 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
     * `indeterminate/malignant`
   * Stored as: `meta.clinical.benign_malignant`
   * Note: the value of `benign_malignant` interacts with `meta.clinical.diagnosis`:
-    * If `meta.clinical.diagnosis` is `melanoma`, then `benign_malignant` must be `malignant` (and if absent, will be automatically set as such).
-    * If `meta.clinical.diagnosis` is `nevus`, then `benign_malignant` must be `benign`, `indeterminate/benign`, or `indeterminate` (and if absent and `diagnosis_confirm_type` is not `histopathology` or absent, will automatically be set as such).
-    * If `meta.clinical.diagnosis` is `basal cell carcinoma` or `squamous cell carcinoma`, and if `benign_malignant` is `benign` or `indeterminate/benign`, then a warning will be issued.
+    * If `meta.clinical.diagnosis` is `melanoma`, then `benign_malignant` must be `malignant`.
+    * If `meta.clinical.diagnosis` is `nevus`, then `benign_malignant` must be `benign`, `indeterminate/benign`, or `indeterminate`.
 
 * `diagnosis_confirm_type`
   * Allowed values:
@@ -163,7 +146,7 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
     * `confocal microscopy with consensus dermoscopy`
   * Stored as: `meta.clinical.diagnosis_confirm_type`
   * Note: the value of `diagnosis_confirm_type` interacts with `meta.clinical.benign_malignant`:
-    * If `meta.clinical.benign_malignant` is `indeterminate/benign`, `indeterminate/malignant`, `indeterminate`, or `malignant` (i.e. anything other than `benign` or absent), then `diagnosis_confirm_type` must be `histopathology` (and if absent, will be automatically set as such).
+    * If `meta.clinical.benign_malignant` is `indeterminate/benign`, `indeterminate/malignant`, `indeterminate`, or `malignant` (i.e. anything other than `benign` or absent), then `diagnosis_confirm_type` must be `histopathology`.
 
 * `patient_id`
   * Allowed values:
