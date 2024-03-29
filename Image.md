@@ -144,6 +144,7 @@ The following metadata fields only apply when `meta.acquisition.image_type` is `
     * `serial imaging showing no change`
     * `single image expert consensus`
     * `confocal microscopy with consensus dermoscopy`
+    * `single contributor clinical assessment`
   * Stored as: `meta.clinical.diagnosis_confirm_type`
   * Note: the value of `diagnosis_confirm_type` interacts with `meta.clinical.benign_malignant`:
     * If `meta.clinical.benign_malignant` is `indeterminate/benign`, `indeterminate/malignant`, `indeterminate`, or `malignant` (i.e. anything other than `benign` or absent), then `diagnosis_confirm_type` must be `histopathology`.
